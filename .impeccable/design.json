@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T16:30:00-03:00",
+  "title": "Design System: Deborah Goulart — Portfólio",
+  "extensions": {
+    "colorMeta": {
+      "emerald-primary": {
+        "role": "primary",
+        "displayName": "Emerald Primary",
+        "canonical": "#059669",
+        "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#059669", "#34d399", "#a7f3d0", "#ecfdf5"]
+      },
+      "sky-accent": {
+        "role": "secondary",
+        "displayName": "Sky Accent",
+        "canonical": "#0284C7",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#bae6fd", "#f0f9ff"]
+      },
+      "teal-accent": {
+        "role": "tertiary",
+        "displayName": "Teal Accent",
+        "canonical": "#0D9488",
+        "tonalRamp": ["#042f2e", "#134e4a", "#115e59", "#0f766e", "#0d9488", "#2dd4bf", "#99f6e4", "#f0fdfa"]
+      },
+      "slate-ground": {
+        "role": "neutral",
+        "displayName": "Slate Ground",
+        "canonical": "#F8FAFC",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Top-level section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project card headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Summaries and experience prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Technology tags and compact labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-card",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -8px rgba(15, 23, 42, 0.06)",
+        "purpose": "Project cards and contact container lift."
+      },
+      {
+        "name": "shadow-portrait",
+        "value": "0 12px 32px -12px rgba(5, 150, 105, 0.22), 0 4px 12px rgba(15, 23, 42, 0.06)",
+        "purpose": "Portrait frame depth over emerald wash."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hover transitions for buttons, cards, links, and screenshot zoom."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "820px" },
+      { "name": "lg", "value": "980px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action for downloading the English CV.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Baixar CV (EN)</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:10px 20px; border:1px solid transparent; border-radius:8px; background:#059669; color:#ffffff; font-family:'Vazirmatn',sans-serif; font-weight:600; font-size:15px; cursor:pointer; transition:background-color 160ms cubic-bezier(0.16,1,0.3,1), transform 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background:#047857; } .ds-btn-primary:active { transform:translateY(1px); } .ds-btn-primary:focus-visible { outline:2px solid #059669; outline-offset:3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined action for secondary links like GitHub or email copy.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">GitHub</button>",
+      "css": ".ds-btn-secondary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:10px 20px; border:1px solid #CBD5E1; border-radius:8px; background:#ffffff; color:#0F172A; font-family:'Vazirmatn',sans-serif; font-weight:600; font-size:15px; cursor:pointer; transition:border-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-secondary:hover { border-color:#334155; } .ds-btn-secondary:focus-visible { outline:2px solid #059669; outline-offset:3px; }"
+    },
+    {
+      "name": "Tag Pill",
+      "kind": "chip",
+      "refersTo": "tag-pill",
+      "description": "Tinted technology pill inside project cards.",
+      "html": "<span class=\"ds-tag-pill\">Node.js</span>",
+      "css": ".ds-tag-pill { display:inline-flex; align-items:center; padding:4px 10px; border-radius:999px; background:#D1FAE5; color:#065F46; font-family:'Vazirmatn',sans-serif; font-weight:500; font-size:13px; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Card featuring colored preview stage, title, concise description, tags, and external links.",
+      "html": "<article class=\"ds-project-card\"><div class=\"ds-project-stage\"></div><div class=\"ds-project-body\"><h3>FinAI Dashboard</h3><p>Plataforma de inteligência financeira com Node.js, Fastify e Gemini.</p></div></article>",
+      "css": ".ds-project-card { border:1px solid #E2E8F0; border-radius:16px; background:#ffffff; overflow:hidden; box-shadow:0 1px 2px rgba(15,23,42,0.04),0 8px 24px -8px rgba(15,23,42,0.06); } .ds-project-stage { height:120px; background:#E6F7F1; border-bottom:1px solid #E2E8F0; } .ds-project-body { padding:20px; color:#0F172A; font-family:'PT Sans',sans-serif; } .ds-project-body h3 { margin:0 0 8px; font-family:'Vazirmatn',sans-serif; font-size:19px; } .ds-project-body p { margin:0; color:#475569; font-size:15px; }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "button-secondary",
+      "description": "Sticky top bar over emerald wash with brand mark and section links.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">Deborah Goulart</a><nav class=\"ds-links\"><a href=\"#projetos\">Projetos</a><a href=\"#stack\">Stack</a><a href=\"#contato\">Contato</a></nav></header>",
+      "css": ".ds-nav { display:flex; align-items:center; justify-content:space-between; padding:12px 24px; background:#ECFDF5; border-bottom:1px solid #CBEADF; font-family:'Vazirmatn',sans-serif; } .ds-brand { font-weight:700; color:#0F172A; text-decoration:none; } .ds-links { display:flex; gap:16px; } .ds-links a { color:#334155; font-size:15px; font-weight:500; text-decoration:none; } .ds-links a:hover { color:#0F172A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Esmeralda & Ardósia — Vitrine de Engenharia Luminosa",
+    "overview": "A linguagem visual do portfólio traduz rigor técnico de back-end e dados para uma superfície diurna, limpa e acolhedora. Uma faixa inicial em verde-esmeralda suave (#ECFDF5 até #F2FBF8) ancora a identidade pessoal, a foto real e o acesso direto ao currículo em inglês, abrindo em seguida para um fundo neutro em branco-ardósia (#F8FAFC) onde os projetos reais aparecem em molduras coloridas sem ruído visual.\n\nRejeitamos intencionalmente fundos escuros com brilho neon, caixas excessivamente aninhadas, rótulos decorativos acima de títulos (kickers) e o formato longo de currículo tradicional.",
+    "keyCharacteristics": [
+      "Superfície diurna de alto contraste (#0F172A sobre #F8FAFC e #ECFDF5) com acento funcional único para ações primárias (#059669).",
+      "Capturas reais dos sistemas emolduradas em estágios coloridos suaves (#E6F7F1, #EAF2FB, #E7F6F6) sem corte nas interfaces.",
+      "Alinhamento estrito de bordas horizontais (max-width: 1120px) do cabeçalho ao rodapé.",
+      "Tipografia auto-hospedada (Vazirmatn + PT Sans) para carregamento previsível e sem dependência externa."
+    ],
+    "rules": [
+      {
+        "name": "The Uncropped Proof Rule",
+        "body": "Nenhuma captura real de projeto deve ser recortada por object-fit: cover quando sua proporção diferir do palco colorido; os screenshots usam object-fit: contain dentro de uma janela branca de borda limpa para preservar logos, barras e controles originais.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do manter todos os alvos interativos (botões, links, hambúrguer) com altura mínima de 44px e scroll-margin-top: 84px nas âncoras por causa do cabeçalho fixo.",
+      "Do preservar o uso de fontes auto-hospedadas (public/fonts/) e imagens reais com proveniência embutida (public/images/).",
+      "Do manter descrições de projetos curtas e ancoradas em entregas verificáveis."
+    ],
+    "donts": [
+      "Don't adicionar kickers/eyebrows acima de títulos de seção nem numeração 01/02/03 nas seções.",
+      "Don't usar texto com gradiente, vidro fosco decorativo (backdrop-filter) no cabeçalho ou emojis no lugar de ícones SVG.",
+      "Don't replicar o conteúdo completo do currículo dentro da página."
+    ]
+  }
+}
