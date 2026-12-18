@@ -170,7 +170,7 @@ async function handleCopyEmail() {
         <div class="contact-panel">
           <div>
             <p class="contact-lead">
-              Aberta a oportunidades como desenvolvedora back-end, engenharia de dados e sistemas com IA.
+              Aberta a oportunidades em IA generativa, desenvolvimento back-end, APIs e soluções com LLMs e RAG.
             </p>
 
             <div class="email-row">
