@@ -137,6 +137,12 @@ button {
   align-items: center;
 }
 
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
 .nav-list {
   display: flex;
   align-items: center;
@@ -162,6 +168,52 @@ button {
 .nav-link:hover {
   color: var(--ink-primary);
   background-color: rgba(5, 150, 105, 0.08);
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid var(--border-hero);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  transition:
+    border-color var(--duration-fast) var(--ease-out-expo),
+    transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent-emerald);
+}
+
+.lang-toggle:active {
+  transform: translateY(1px);
+}
+
+.lang-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 34px;
+  padding-inline: 0.5rem;
+  border-radius: 5px;
+  color: var(--ink-muted);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-expo),
+    color var(--duration-fast) var(--ease-out-expo);
+}
+
+.lang-option.is-active {
+  background-color: var(--accent-emerald-soft);
+  color: var(--accent-emerald-ink);
+  font-weight: 700;
 }
 
 .nav-toggle {
@@ -771,28 +823,10 @@ button {
   color: var(--ink-muted);
 }
 
-.footer-cv-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0.5rem 0.875rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
-  background: var(--bg-surface);
-  color: var(--ink-primary);
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.875rem;
-  text-decoration: none;
-}
-
-.footer-cv-btn:hover {
-  border-color: var(--accent-emerald);
-  color: var(--accent-emerald-ink);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .btn,
+  .lang-toggle,
+  .lang-option,
   .project-card,
   .project-shot,
   .nav-link,

@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import type { ProjectItem } from '../data/portfolio'
+import type { PortfolioContent, ProjectItem } from '../data/portfolio'
 import AppIcon from './AppIcon.vue'
 
 defineProps<{
   project: ProjectItem
+  labels: PortfolioContent['ui']['projectCard']
 }>()
 </script>
 
@@ -26,7 +27,7 @@ defineProps<{
       <h3 class="project-title">{{ project.title }}</h3>
       <p class="project-summary">{{ project.summary }}</p>
 
-      <ul class="tag-row" aria-label="Tecnologias utilizadas">
+      <ul class="tag-row" :aria-label="labels.technologiesAriaLabel">
         <li
           v-for="tag in project.tags"
           :key="tag"
@@ -45,7 +46,7 @@ defineProps<{
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span>Abrir projeto</span>
+          <span>{{ labels.openProject }}</span>
           <AppIcon name="arrow-up-right" :size="16" />
         </a>
 
@@ -56,7 +57,7 @@ defineProps<{
           rel="noopener noreferrer"
         >
           <AppIcon name="github" :size="16" />
-          <span>Repositório</span>
+          <span>{{ labels.repository }}</span>
         </a>
 
         <span v-if="project.runtimeNote" class="project-runtime">
